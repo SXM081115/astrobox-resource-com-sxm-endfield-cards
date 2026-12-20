@@ -3,7 +3,7 @@
     "id": "com.sxm.endfield.cards",
     "restype": "quick_app",
     "name": "妙趣游乐",
-    "description": "《妙趣游乐 》是一款以《明日方舟:终末地》的限时活动为蓝本的,运行在小米手环 9 Pro,10 Pro 上的腕上卡牌游戏,支持本地游玩与附近蓝牙联机.游戏包含两种玩法：在“巫数乱斗”中选择祝福，与三名电脑对手比拼点数，决定继续抽牌还是及时停牌；在“环带斗牌”中争夺军阀位置，组合手牌、夺取牌权并击败对手。局内还设有商店、牌包、改牌、挑战、战绩和头像收藏系统.玩家可以兑换并装备多种头像,最多进行 15 轮挑战,无需联网也能随时继续单机牌局,和朋友联机时则可创建房间,准备入座,共同开启一桌轻量,快速,适合手腕操作的卡牌对决。\n\n声明:目前联机功能仅在10Pro,9Pro生效, RW等待上游AstroLink适配.",
+    "description": "《妙趣游乐 》是一款以《明日方舟:终末地》的限时活动为蓝本的,运行在小米手环 9 Pro,10 Pro 上的腕上卡牌游戏,支持本地游玩与附近蓝牙联机.游戏包含两种玩法：在“巫数乱斗”中选择祝福，与三名电脑对手比拼点数，决定继续抽牌还是及时停牌；在“环带斗牌”中争夺军阀位置，组合手牌、夺取牌权并击败对手。局内还设有商店、牌包、改牌、挑战、战绩和头像收藏系统.玩家可以兑换并装备多种头像,最多进行 15 轮挑战,无需联网也能随时继续单机牌局,和朋友联机时则可创建房间,准备入座,共同开启一桌轻量,快速,适合手腕操作的卡牌对决。\n\n声明:目前联机功能仅在10Pro,9Pro生效, Redmi Watch与Xiaomi Watch等待上游AstroLink适配.",
     "preview": [
       "media/cover.png",
       "media/astrolink-540-part1.webp",
@@ -25,7 +25,7 @@
   },
   "links": [
     {
-      "title": "环上终末地",
+      "title": "推荐资源:环上终末地",
       "url": "https://abox.run/open?source=resv2&id=icu.sxm2027.endfield&provider=OfficialV2",
       "icon": "book"
     },
@@ -60,6 +60,31 @@
       "version": "1.1.1",
       "file_name": "downloads/com.sxm.endfield.cards.release.1.1.1.rpk",
       "versionCode": 6
+    },
+    "xmws4xring": {
+      "version": "1.0.4",
+      "file_name": "downloads/com.sxm.endfield.cards.release.1.0.4.rpk",
+      "versionCode": 5
+    },
+    "xmws441": {
+      "version": "1.0.4",
+      "file_name": "downloads/com.sxm.endfield.cards.release.1.0.4.rpk",
+      "versionCode": 5
+    },
+    "xmws4": {
+      "version": "1.0.4",
+      "file_name": "downloads/com.sxm.endfield.cards.release.1.0.4.rpk",
+      "versionCode": 5
+    },
+    "xmws541": {
+      "version": "1.0.4",
+      "file_name": "downloads/com.sxm.endfield.cards.release.1.0.4.rpk",
+      "versionCode": 5
+    },
+    "xmws5": {
+      "version": "1.0.4",
+      "file_name": "downloads/com.sxm.endfield.cards.release.1.0.4.rpk",
+      "versionCode": 5
     }
   },
   "ext": {
